@@ -46,7 +46,7 @@ footer{border-top:1px solid var(--line);padding-block:34px max(34px,env(safe-are
 @media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-delay:0s!important;animation-iteration-count:1!important;transition:none!important}html{scroll-behavior:auto}}
 .mate{position:relative;overflow:hidden;min-height:max(100svh,600px);display:flex;align-items:center;padding-block:14vh!important}.mate .in{position:relative;z-index:2;width:100%}.mate picture{position:absolute;inset:0}.mate picture img{width:100%;height:100%;object-fit:cover;object-position:78% 55%;display:block}.mate picture::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,7,8,.80),rgba(6,7,8,.46) 38%,transparent 62%),linear-gradient(var(--bg),transparent 24%,transparent 80%,rgba(6,7,8,.55))}.mate h2{font-size:clamp(40px,5.7vw,84px)!important;max-width:6.2em!important}
 @media(max-width:760px){.mate{display:block;min-height:0;padding-block:0 12vh!important}.mate picture{position:relative;display:block;inset:auto}.mate picture img{height:auto;aspect-ratio:1080/1094}.mate picture::after{background:linear-gradient(var(--bg),transparent 18%,transparent 66%,var(--bg))}.mate .in{margin-top:0}.mate picture::after{inset:0 0 -2px!important}}
-</style>
+.inside .in{grid-template-columns:1fr;min-height:0;padding-block:18vh 12vh}.inside h2{font-size:clamp(40px,5.7vw,84px);max-width:8em}</style>
 </head>
 <body>
 <header><div class="in"><a class="logo" href="#top"><i></i>ZUZU ROBO</a><a href="#join">Join the waitlist</a></div></header>
@@ -67,7 +67,7 @@ footer{border-top:1px solid var(--line);padding-block:34px max(34px,env(safe-are
 
 
 
-<section class="inside"><div class="in"><div><h2>AI finally has a body.</h2><p class="big">Until now, AI lived behind a screen. Kukki lives in your home, with you.</p></div><video id="film" muted loop playsinline preload="metadata" poster="assets/kukki-light.webp" aria-label="Kukki begins as light, a ring passes over her, and she is real"><source src="assets/kukki-light.mp4" type="video/mp4"></video></div></section>
+<section class="inside"><div class="in"><div><h2>AI finally has a body.</h2><p class="big">Until now, AI lived behind a screen. Kukki lives in your home, with you.</p></div></div></section>
 
 <section class="why mate"><picture><source media="(max-width:760px)" srcset="assets/kukki-home-phone.webp"><img src="assets/kukki-home.webp" alt="Kukki on a wooden table in a living room at night, a ring of warm light around her feet, looking at you" loading="lazy" width="1920" height="1080"></picture><div class="in"><h2>Meet your new roommate.</h2><p class="big">Always home. Always happy to see you.</p><a class="btn" href="#join">Get your own Kukki</a></div></section>
 <section class="join" id="join"><div class="in"><h2>Get your own Kukki.</h2><p><b>The robo side of life starts here.</b> We are building the first ones now. Orders open when she does everything on this page, and the waitlist gets her first.</p>
@@ -97,7 +97,7 @@ b.addEventListener('click',e=>{e.stopPropagation();hello()});
 setTimeout(hello,2600);
 document.addEventListener('click',e=>{if(!said&&!e.target.closest('#join'))hello()})}
 
-{const v=document.getElementById('film');if(!matchMedia('(prefers-reduced-motion:reduce)').matches)new IntersectionObserver(e=>{e[0].isIntersecting?v.play().catch(()=>{}):v.pause()},{threshold:.25}).observe(v)}
+
 </script>
 </body>
 </html>
