@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 
 
-<meta property="og:title" content="Kukki, your own companion robot"><meta property="og:description" content="She remembers you, knows your face, learns what you like and does things for you."><link rel="canonical" href="https://zuzurobo.ai/"><meta property="og:type" content="website"><meta property="og:site_name" content="Zuzu Robo"><meta property="og:image" content="https://zuzurobo.ai/assets/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta property="og:url" content="https://zuzurobo.ai/">
+<meta property="og:title" content="Kukki, your own companion robot"><meta property="og:description" content="She remembers you, knows your face, learns what you like and does things for you."><link rel="canonical" href="https://zuzurobo.ai/"><meta property="og:type" content="website"><meta property="og:site_name" content="Zuzu Robo"><meta property="og:image" content="https://zuzurobo.ai/assets/share.jpg?v=2"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta property="og:url" content="https://zuzurobo.ai/">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;800&family=Instrument+Sans:wght@400;500;600&display=swap">
 <style>
@@ -23,8 +23,8 @@ header{position:absolute;inset:0 0 auto;z-index:5;padding-top:max(18px,env(safe-
 header a:last-child{font-weight:600;text-underline-offset:5px;padding:12px 0}
 /* hero */
 .hero{position:relative;min-height:100svh;overflow:hidden;display:grid;align-items:end;touch-action:pan-y}
-.her{position:absolute;right:-5vw;bottom:0;height:min(80svh,780px);aspect-ratio:2020/1603}.her img{position:absolute;inset:0;width:100%;height:100%;display:block}
-.her .dim{opacity:.5}.her img{filter:brightness(1.12)}.her .lit{-webkit-mask-image:radial-gradient(circle var(--r,300px) at var(--x,40%) var(--y,30%),#000 0,rgba(0,0,0,.85) 35%,transparent 100%);mask-image:radial-gradient(circle var(--r,300px) at var(--x,40%) var(--y,30%),#000 0,rgba(0,0,0,.85) 35%,transparent 100%)}
+.her{position:absolute;right:-5vw;bottom:0;height:min(80svh,780px);aspect-ratio:1860/1420;mix-blend-mode:lighten}.her img{position:absolute;inset:0;width:100%;height:100%;display:block}
+.her .dim{opacity:.72}.her img{filter:brightness(1.06)}.her .lit{-webkit-mask-image:radial-gradient(circle var(--r,300px) at var(--x,40%) var(--y,30%),#000 0,rgba(0,0,0,.85) 35%,transparent 100%);mask-image:radial-gradient(circle var(--r,300px) at var(--x,40%) var(--y,30%),#000 0,rgba(0,0,0,.85) 35%,transparent 100%)}
 .hero .in{position:relative;z-index:2;width:100%;padding-bottom:9vh;display:grid;gap:20px;pointer-events:none}.hero .in>*{pointer-events:auto;justify-self:start}
 h1{font-size:clamp(38px,6.6vw,94px);font-weight:800;max-width:7.4em}.bub{quotes:none;position:absolute;right:66%;top:3%;white-space:nowrap;font:600 clamp(17px,1.9vw,25px)/1.2 var(--d);color:#140d04;background:var(--warm);padding:.7em 1em;border-radius:1.2em 1.2em .25em 1.2em;opacity:0;animation:say .5s 2.6s forwards}button.bub{border:0;cursor:pointer;display:flex;align-items:center;gap:.5em;z-index:3}.bub svg{width:1.2em;height:1.2em;flex:none}.bub.on svg{animation:talk .45s infinite alternate}@keyframes talk{to{transform:scale(1.22)}}@keyframes say{to{opacity:1}}
 .hero p{font-size:clamp(19px,2.1vw,24px);max-width:25em;line-height:1.4}
@@ -52,7 +52,7 @@ footer{border-top:1px solid var(--line);padding-block:34px max(34px,env(safe-are
 <header><div class="in"><a class="logo" href="#top"><i></i>ZUZU ROBO</a><a href="#join">Join the waitlist</a></div></header>
 <main id="top">
 <section class="hero" id="hero">
-  <div class="her" id="her"><img class="dim" src="assets/kukki-front.webp" alt=""><img class="lit" src="assets/kukki-front.webp" alt="Kukki, a fluffy grey penguin robot with a black head, a white face and a black beak, looking at you with both eyes"><button class="bub" id="hi" type="button" aria-label="Hear Kukki say hello"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.6 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Hello, I am Kukki.</button></div>
+  <div class="her" id="her"><img class="dim" src="assets/kukki-portrait.webp" alt=""><img class="lit" src="assets/kukki-portrait.webp" alt="Kukki, a fluffy grey penguin robot with a black head, a white face and a black beak, looking at you with both eyes"><button class="bub" id="hi" type="button" aria-label="Hear Kukki say hello"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.6 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Hello, I am Kukki.</button></div>
   <div class="in"><h1>Your own companion robot</h1><p>Kukki lives in your home. She remembers you, knows your face and your voice, learns what you like, and does things for you.</p><a class="btn" href="#join">Get your own Kukki</a></div>
 </section>
 <section class="day" id="does"><div class="in"><h2>A robot who knows you</h2><ol>
