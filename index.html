@@ -93,7 +93,12 @@ fetch('assets/kukki3d.json').then(r=>r.json()).then(d=>{const b=atob(d.b),B=new 
 new IntersectionObserver(e=>{vis=e[0].isIntersecting}).observe(c);c.addEventListener('pointerdown',e=>{drag=true;lx=e.clientX});addEventListener('pointerup',()=>{drag=false;hold=performance.now()});addEventListener('pointermove',e=>{if(drag){ang+=(e.clientX-lx)*.009;lx=e.clientX}else look=(e.clientX/innerWidth-.5)*.5});
 const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;(function f(t){if(vis&&n){const D=Math.min(2,devicePixelRatio||1),W=c.clientWidth*D|0,H=c.clientHeight*D|0;if(c.width!==W||c.height!==H){c.width=W;c.height=H;g.viewport(0,0,W,H)}if(!drag&&!calm&&t-hold>2500){const to=Math.sin(t/3800)*.75+look;ang=Math.atan2(Math.sin(ang),Math.cos(ang));ang+=(to-ang)*.03}if(calm)ang=-.4;
 const s=Math.min(H/.235,W/.262)*.82;g.clearColor(0,0,0,0);g.clear(g.COLOR_BUFFER_BIT);g.uniform1f(u.r,ang);g.uniform2f(u.q,2*s/W,2*s/H);g.uniform1f(u.w,calm?.5:-.14+(t/11000%1)*.34);g.uniform1f(u.d,D);g.uniform1f(u.h,s/D*.00118);g.drawArrays(g.POINTS,0,n)}requestAnimationFrame(f)})(0)})();
-document.getElementById('f').addEventListener('submit',e=>{if(!/(^|\.)zuzurobo\.ai$/.test(location.hostname)){e.preventDefault();document.getElementById('note').textContent='This is the private preview, so nothing was sent.';return}setTimeout(()=>{document.getElementById('note').textContent='Thank you. Check your email to confirm.'},300)});
+document.getElementById('f').addEventListener('submit',async e=>{e.preventDefault();const f=e.target,n=document.getElementById('note'),b=f.querySelector('button'),say=t=>n.textContent=t;
+if(!/(^|\.)zuzurobo\.ai$/.test(location.hostname)){say('This is the private preview, so nothing was sent.');return}
+b.disabled=true;say('One moment...');
+try{const r=await(await fetch(f.action,{method:'POST',body:new FormData(f)})).json();
+if(r.success){f.reset();say('Thank you! Now open your email and confirm, so Kukki can find you.')}else say('That email address does not look right. Please check it.')}
+catch(_){say('That did not work. Please try again in a moment.')}b.disabled=false});
 
 /* Her hello. Browsers usually block sound until the visitor taps, so it tries at once and otherwise waits for the first tap. */
 {const b=document.getElementById('hi'),a=new Audio('assets/hello.mp3');let said=false;a.preload='auto';
